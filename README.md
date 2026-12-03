@@ -4,7 +4,7 @@ Plugin [Dalamud](https://github.com/goatcorp/Dalamud) hiển thị **phụ đề
 Final Fantasy XIV: overlay ImGui, chữ có dấu chuẩn (font BeVietnam Pro), giữ nguyên tên riêng
 tiếng Anh để dễ tra cứu cùng cộng đồng. Bản dịch làm sẵn ngoại tuyến — **không sửa dữ liệu game**.
 
-> **Mới nhất — v1.7.7.1:** **nhật ký nhiệm vụ tiếng Việt** cho A Realm Reborn và Heavensward — bấm phím J, hộp nhận quest và hộp trả quest nay hiện tên quest, đoạn tóm tắt cốt truyện và mục tiêu bằng tiếng Việt.
+> **Mới nhất — v1.7.7.2:** **nhật ký nhiệm vụ tiếng Việt trọn từ A Realm Reborn tới Dawntrail** (phím J, hộp nhận và hộp trả quest), cùng **toàn bộ nhiệm vụ sự kiện mùa và collab** — cả thoại lẫn nhật ký.
 
 ## Cài đặt
 
@@ -50,6 +50,7 @@ Mỗi bản mở rộng gồm:
 
 ## Lịch sử phiên bản
 
+- **v1.7.7.2** — **Nhật ký nhiệm vụ tiếng Việt tới hết Dawntrail**: thêm Stormblood, Shadowbringers, Endwalker và Dawntrail (khoảng 9.300 câu tóm tắt và mục tiêu, tên tiếng Việt của gần 2.800 nhiệm vụ). **256 nhiệm vụ sự kiện mùa và collab** (Heavensturn, Valentione's Day, Little Ladies' Day, Hatching-tide, Moonfire Faire, The Rising, All Saints' Wake, Starlight và các collab) dịch cả thoại lẫn nhật ký. Dòng mục tiêu thống nhất cách viết: "Báo cáo với…", "bãi đáp phi thuyền"…; side quest vẫn chưa có nhật ký.
 - **v1.7.7.1** — **Nhật ký nhiệm vụ tiếng Việt (A Realm Reborn → Heavensward)**: đoạn tóm tắt cốt truyện và mục tiêu hiện trong sổ nhật ký (phím J), hộp nhận quest và hộp trả quest, gần 10.000 câu, kèm tên tiếng Việt của khoảng 1.300 nhiệm vụ hiện màu vàng phía trên. Gồm cốt truyện chính, nhiệm vụ Nghề & Job, nhiệm vụ mở khoá tính năng và Duty; side quest sẽ có ở bản sau. Overlay nhật ký phím J luôn nằm bên phải cửa sổ, có nhãn “Mô tả quest” / “Mục tiêu”.
 - **v1.7.6.1** — Bản vá **The Smith**: khoảng 260 câu thoại của the Smith (hướng dẫn người mới, mentor, Novice Network, đăng ký Hall of the Novice), ba thầy Hall of the Novice (Master of Shields, Master of Arms, Master of Magicks) cùng lời phát thưởng, và sách hướng dẫn trong Hall. Sửa khoảng 50 câu chỉ dẫn trong trận bị mất tên chiêu (“Use Tomahawk to…”) hoặc chỉ đúng một nhánh nam/nữ nên hiện tiếng Anh.
 - **v1.7.6** — **Khung theo dõi nhiệm vụ tiếng Việt**: khoảng 5.600 dòng mục tiêu trước đây hiện tiếng Anh (phần lớn ở Shadowbringers, Endwalker và Dawntrail tới 7.x, cùng nhiệm vụ bộ tộc, side quest, Beastmaster, Occult Crescent), kể cả 108 dòng thu hái, câu cá và vũ khí relic có tên vật phẩm do game điền. **Cảnh mở đầu A Realm Reborn**: lời kể trận Carteneau, chuyến đi tới Gridania, Limsa Lominsa và Ul'dah cùng những hướng dẫn đầu game, và cảnh kết 2.0, khoảng 380 câu, trước đây bị sót vì là nhiệm vụ ẩn không có tên. Sửa lỗi: khoảng 670 câu có **họ** của nhân vật hiện nguyên tiếng Anh; câu rẽ theo **chủng tộc** và **thành bang khởi đầu** nay hiện đúng nhân vật của bạn (trước đây luôn ra nhánh Hyur/Limsa Lominsa); khoảng 200 câu có chức danh Grand Company viết hoa; câu có nút bấm bàn phím hoặc tay cầm; câu bị ô thoại tự xuống dòng sau dấu gạch; gần 200 câu trả lại đúng chỗ tên nhân vật.
