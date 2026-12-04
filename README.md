@@ -51,6 +51,7 @@ Mỗi bản mở rộng gồm:
 
 ## Lịch sử phiên bản
 
+- **v1.7.7.4** — Tên tiếng Việt cho toàn bộ side quest (khoảng 2.450 tên), hiện màu vàng phía trên nhật ký.
 - **v1.7.7.3** — **Nhật ký side quest tiếng Việt** từ A Realm Reborn tới Dawntrail: gần 6.900 câu tóm tắt và mục tiêu của khoảng 2.200 nhiệm vụ phụ, kể cả nhiệm vụ bộ tộc. Thêm thông báo hệ thống và ô chọn trong quest Endwalker còn sót, sửa vài dòng mục tiêu quest sự kiện hiện lại tiếng Anh.
 - **v1.7.7.2** — **Nhật ký nhiệm vụ tiếng Việt tới hết Dawntrail**: thêm Stormblood, Shadowbringers, Endwalker và Dawntrail (khoảng 9.300 câu tóm tắt và mục tiêu, tên tiếng Việt của gần 2.800 nhiệm vụ). **256 nhiệm vụ sự kiện mùa và collab** (Heavensturn, Valentione's Day, Little Ladies' Day, Hatching-tide, Moonfire Faire, The Rising, All Saints' Wake, Starlight và các collab) dịch cả thoại lẫn nhật ký. Dòng mục tiêu thống nhất cách viết: "Báo cáo với…", "bãi đáp phi thuyền"…; side quest vẫn chưa có nhật ký.
 - **v1.7.7.1** — **Nhật ký nhiệm vụ tiếng Việt (A Realm Reborn → Heavensward)**: đoạn tóm tắt cốt truyện và mục tiêu hiện trong sổ nhật ký (phím J), hộp nhận quest và hộp trả quest, gần 10.000 câu, kèm tên tiếng Việt của khoảng 1.300 nhiệm vụ hiện màu vàng phía trên. Gồm cốt truyện chính, nhiệm vụ Nghề & Job, nhiệm vụ mở khoá tính năng và Duty; side quest sẽ có ở bản sau. Overlay nhật ký phím J luôn nằm bên phải cửa sổ, có nhãn “Mô tả quest” / “Mục tiêu”.
