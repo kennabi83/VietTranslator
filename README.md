@@ -4,7 +4,7 @@ Plugin [Dalamud](https://github.com/goatcorp/Dalamud) hiển thị **phụ đề
 Final Fantasy XIV: overlay ImGui, chữ có dấu chuẩn (font BeVietnam Pro), giữ nguyên tên riêng
 tiếng Anh để dễ tra cứu cùng cộng đồng. Bản dịch làm sẵn ngoại tuyến — **không sửa dữ liệu game**.
 
-> **Mới nhất — v1.7.7.3:** **nhật ký side quest tiếng Việt** từ A Realm Reborn tới Dawntrail (gần 6.900 câu), cùng thông báo hệ thống và ô chọn trong quest Endwalker.
+> **Mới nhất — v1.7.7.5:** **tên tiếng Việt cho toàn bộ side quest**, cùng các thông báo còn sót: điều chỉnh vũ khí Manderville và phantom, lưu nhật ký YoRHa, thông báo nhận vũ khí có tên vật phẩm.
 
 ## Cài đặt
 
@@ -51,6 +51,7 @@ Mỗi bản mở rộng gồm:
 
 ## Lịch sử phiên bản
 
+- **v1.7.7.5** — Thêm câu còn sót sau đợt rà soát: thoại và thông báo điều chỉnh thuộc tính vũ khí Manderville và vũ khí phantom, 22 thông báo lưu nhật ký YoRHa, thông báo nhận/đổi vũ khí có tên vật phẩm, vài dòng mục tiêu duty bộ tộc. Tên nhiệm vụ hằng ngày không còn hiện ký tự lạ ở đầu.
 - **v1.7.7.4** — Tên tiếng Việt cho toàn bộ side quest (khoảng 2.450 tên), hiện màu vàng phía trên nhật ký.
 - **v1.7.7.3** — **Nhật ký side quest tiếng Việt** từ A Realm Reborn tới Dawntrail: gần 6.900 câu tóm tắt và mục tiêu của khoảng 2.200 nhiệm vụ phụ, kể cả nhiệm vụ bộ tộc. Thêm thông báo hệ thống và ô chọn trong quest Endwalker còn sót, sửa vài dòng mục tiêu quest sự kiện hiện lại tiếng Anh.
 - **v1.7.7.2** — **Nhật ký nhiệm vụ tiếng Việt tới hết Dawntrail**: thêm Stormblood, Shadowbringers, Endwalker và Dawntrail (khoảng 9.300 câu tóm tắt và mục tiêu, tên tiếng Việt của gần 2.800 nhiệm vụ). **256 nhiệm vụ sự kiện mùa và collab** (Heavensturn, Valentione's Day, Little Ladies' Day, Hatching-tide, Moonfire Faire, The Rising, All Saints' Wake, Starlight và các collab) dịch cả thoại lẫn nhật ký. Dòng mục tiêu thống nhất cách viết: "Báo cáo với…", "bãi đáp phi thuyền"…; side quest vẫn chưa có nhật ký.
