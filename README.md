@@ -4,7 +4,7 @@ Plugin [Dalamud](https://github.com/goatcorp/Dalamud) hiển thị **phụ đề
 Final Fantasy XIV: overlay ImGui, chữ có dấu chuẩn (font BeVietnam Pro), giữ nguyên tên riêng
 tiếng Anh để dễ tra cứu cùng cộng đồng. Bản dịch làm sẵn ngoại tuyến — **không sửa dữ liệu game**.
 
-> **Mới nhất — v1.7.7.5:** **tên tiếng Việt cho toàn bộ side quest**, cùng các thông báo còn sót: điều chỉnh vũ khí Manderville và phantom, lưu nhật ký YoRHa, thông báo nhận vũ khí có tên vật phẩm.
+> **Mới nhất — v1.7.7.6:** **NPC đứng đường, NPC dịch vụ, FATE và Leve nói tiếng Việt**: lời NPC khi bắt chuyện ngoài phố, kịch bản Custom Delivery, Eureka, Doman Enclave, Ishgard Restoration…, thoại và câu hỏi tham gia FATE, thoại Levequest.
 
 ## Cài đặt
 
@@ -44,6 +44,7 @@ Mỗi bản mở rộng gồm:
 - **Thoại giữa trận** trong nhiệm vụ, và **thoại boss** bên trong dungeon/trial/raid (từ v1.6.0, Dawntrail thêm ở v1.7.0).
 - **Side quest (nhiệm vụ phụ)**: A Realm Reborn tới Shadowbringers từ v1.7.1, Endwalker và Dawntrail từ v1.7.2.
 - **Nhật ký nhiệm vụ** (phím J, hộp nhận và hộp trả quest): cốt truyện, Nghề & Job, Duty, mở khóa tính năng từ v1.7.7.1–v1.7.7.2, side quest từ v1.7.7.3.
+- **NPC đứng đường và NPC dịch vụ** (lời khi bắt chuyện, Custom Delivery, Eureka, Doman Enclave, Ishgard Restoration…), **FATE và Levequest** từ v1.7.7.6. Bong bóng thoại trên đầu NPC và câu NPC hô to chưa có.
 - **Dòng mục tiêu** trong khung theo dõi nhiệm vụ và nhật ký, gồm cả dòng có tên vật phẩm do game điền (thu hái, câu cá, vũ khí relic) — đủ cả sáu bản mở rộng từ v1.7.6.
 
 > **Lưu ý:** dòng nào chưa có bản dịch sẽ hiển thị nguyên bản tiếng Anh — plugin không gây
@@ -51,6 +52,7 @@ Mỗi bản mở rộng gồm:
 
 ## Lịch sử phiên bản
 
+- **v1.7.7.6** — **NPC đứng đường nói tiếng Việt** (khoảng 13.800 câu khi bắt chuyện với NPC ngoài phố). **Kịch bản NPC dịch vụ** (khoảng 21.000 câu): Custom Delivery, Eureka, Doman Enclave, Ishgard Restoration và các NPC dịch vụ khác; câu có con số, tên vật phẩm, ngày giờ do game điền cũng hiện tiếng Việt. **FATE và Levequest**: thoại FATE, câu hỏi tham gia FATE kèm cấp khuyến nghị, thoại người giao Levequest. Tên FATE/Leve hiện dạng “EN (VN)” trong nhật ký.
 - **v1.7.7.5** — Thêm câu còn sót sau đợt rà soát: thoại và thông báo điều chỉnh thuộc tính vũ khí Manderville và vũ khí phantom, 22 thông báo lưu nhật ký YoRHa, thông báo nhận/đổi vũ khí có tên vật phẩm, vài dòng mục tiêu duty bộ tộc. Tên nhiệm vụ hằng ngày không còn hiện ký tự lạ ở đầu.
 - **v1.7.7.4** — Tên tiếng Việt cho toàn bộ side quest (khoảng 2.450 tên), hiện màu vàng phía trên nhật ký.
 - **v1.7.7.3** — **Nhật ký side quest tiếng Việt** từ A Realm Reborn tới Dawntrail: gần 6.900 câu tóm tắt và mục tiêu của khoảng 2.200 nhiệm vụ phụ, kể cả nhiệm vụ bộ tộc. Thêm thông báo hệ thống và ô chọn trong quest Endwalker còn sót, sửa vài dòng mục tiêu quest sự kiện hiện lại tiếng Anh.
