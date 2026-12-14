@@ -4,7 +4,7 @@ Plugin [Dalamud](https://github.com/goatcorp/Dalamud) hiển thị **phụ đề
 Final Fantasy XIV: overlay ImGui, chữ có dấu chuẩn (font BeVietnam Pro), giữ nguyên tên riêng
 tiếng Anh để dễ tra cứu cùng cộng đồng. Bản dịch làm sẵn ngoại tuyến — **không sửa dữ liệu game**.
 
-> **Mới nhất — v1.7.7.7:** **Bong bóng thoại trên đầu NPC và câu NPC hô to hiện tiếng Việt**: một ô tiếng Việt nhỏ nằm ngay trên bong bóng tiếng Anh (bong bóng gốc giữ nguyên), cho câu NPC nói vu vơ ngoài phố và câu NPC hô to trong FATE, quest, sự kiện. Tắt được trong cài đặt.
+> **Mới nhất — v1.7.8:** **Lễ cưới Eternal Bond, Gold Saucer, hộp hỏi dịch chuyển, Cosmic Exploration, người giao Guildleve và thoại dungeon còn sót nói tiếng Việt** — câu có tên cặp đôi, số MGP, giờ quay số do game điền cũng hiện tiếng Việt.
 
 ## Cài đặt
 
@@ -45,6 +45,7 @@ Mỗi bản mở rộng gồm:
 - **Side quest (nhiệm vụ phụ)**: A Realm Reborn tới Shadowbringers từ v1.7.1, Endwalker và Dawntrail từ v1.7.2.
 - **Nhật ký nhiệm vụ** (phím J, hộp nhận và hộp trả quest): cốt truyện, Nghề & Job, Duty, mở khóa tính năng từ v1.7.7.1–v1.7.7.2, side quest từ v1.7.7.3.
 - **NPC đứng đường và NPC dịch vụ** (lời khi bắt chuyện, Custom Delivery, Eureka, Doman Enclave, Ishgard Restoration…), **FATE và Levequest** từ v1.7.7.6.
+- **Lễ cưới Eternal Bond, Gold Saucer (Cactpot, GATE, đua chocobo, Lord of Verminion), hộp hỏi dịch chuyển, thông báo Cosmic Exploration, người giao Guildleve, minigame chụp ảnh** từ v1.7.8.
 - **Bong bóng thoại trên đầu NPC** và **câu NPC hô to** từ v1.7.7.7 (ô tiếng Việt nằm ngay trên bong bóng gốc; tắt ở mục "Dịch bong bóng thoại trên đầu NPC" trong cài đặt). Dòng NPC hô to trong khung chat chưa dịch.
 - **Dòng mục tiêu** trong khung theo dõi nhiệm vụ và nhật ký, gồm cả dòng có tên vật phẩm do game điền (thu hái, câu cá, vũ khí relic) — đủ cả sáu bản mở rộng từ v1.7.6.
 
@@ -53,6 +54,7 @@ Mỗi bản mở rộng gồm:
 
 ## Lịch sử phiên bản
 
+- **v1.7.8** — Lấp gần hết phần thoại còn sót sau đợt kiểm kê toàn bộ file game (khoảng 2.700 câu): **lễ cưới Eternal Bond** (lời moogle dẫn lễ, cả câu có tên hai người), **Gold Saucer** (Jumbo/Mini Cactpot, GATE, đua chocobo, Lord of Verminion, nhân viên nhà trọ), **hộp hỏi dịch chuyển** (“Đi vào…?”, “Mua vé đi…”), **thông báo Cosmic Exploration** và các nội dung lớn, **người giao Guildleve**, **minigame chụp ảnh**, cùng hơn 100 câu thoại boss/NPC trong dungeon còn sót (Sastasha, Deep Dungeon, Omega, Crystal Tower, Bozja…). Câu có giá trị game điền lúc chạy (tên người chơi khác, số MGP, giờ, số thứ tự) cũng hiện tiếng Việt. Thuật ngữ: *malmstone* giữ nguyên tiếng Anh.
 - **v1.7.7.7** — **Bong bóng thoại trên đầu NPC nói tiếng Việt** (khoảng 8.600 câu NPC nói vu vơ ngoài phố, trong quest và sự kiện mùa) và **câu NPC hô to** (khoảng 15.900 câu: lính kêu cứu trong FATE, NPC hét trong quest, MC sự kiện…). Ô tiếng Việt hiện ngay trên bong bóng tiếng Anh, không che chữ gốc; sát mép trên màn hình thì lật xuống dưới. Thêm công tắc "Dịch bong bóng thoại trên đầu NPC" trong cài đặt.
 - **v1.7.7.6** — **NPC đứng đường nói tiếng Việt** (khoảng 13.800 câu khi bắt chuyện với NPC ngoài phố). **Kịch bản NPC dịch vụ** (khoảng 21.000 câu): Custom Delivery, Eureka, Doman Enclave, Ishgard Restoration và các NPC dịch vụ khác; câu có con số, tên vật phẩm, ngày giờ do game điền cũng hiện tiếng Việt. **FATE và Levequest**: thoại FATE, câu hỏi tham gia FATE kèm cấp khuyến nghị, thoại người giao Levequest. Tên FATE/Leve hiện dạng “EN (VN)” trong nhật ký.
 - **v1.7.7.5** — Thêm câu còn sót sau đợt rà soát: thoại và thông báo điều chỉnh thuộc tính vũ khí Manderville và vũ khí phantom, 22 thông báo lưu nhật ký YoRHa, thông báo nhận/đổi vũ khí có tên vật phẩm, vài dòng mục tiêu duty bộ tộc. Tên nhiệm vụ hằng ngày không còn hiện ký tự lạ ở đầu.
